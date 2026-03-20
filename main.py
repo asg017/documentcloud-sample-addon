@@ -24,14 +24,16 @@ class HelloWorld(AddOn):
         for document in self.get_documents():
             # get_documents will iterate through all documents efficiently,
             # either selected or by query, dependeing on which is passed in
-            document.annotations.create(f"Hello {name}!", 0)
+            document.annotations.create(f"Hello {name} xxxx!", 0)
 
-        with open("hello.txt", "w+") as file_:
-            file_.write("Hello world!")
-            self.upload_file(file_)
+        #with open("hello.txt", "w+") as file_:
+        #    file_.write("Hello world!")
+        #    result = self.upload_file(file_)
+        #    #assert result
+        #    print(result.json())
 
         self.set_message("Hello World end!")
-        self.send_mail("Hello World!", "We finished!")
+        #self.send_mail("Hello World!", "We finished!")
 
 
 if __name__ == "__main__":
