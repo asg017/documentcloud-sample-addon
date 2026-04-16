@@ -1,5 +1,5 @@
 # The title is the title of your Add-On
-title: Hello World
+title: CA460 Parser
 # The description will be shown above the form when activating the Add-On
 description: This is an updated simple test add-on
 # Optional instructions field to describe how to use the Add-On
@@ -19,6 +19,11 @@ properties:
   name:
     # the title is what will be shown as the form label
     title: Name
+    # a string is text
+    type: string
+  name2:
+    # the title is what will be shown as the form label
+    title: Name2
     # a string is text
     type: string
 # Categories are what type of Add-On this is. Used to sort the Add-On in the Add-On menu. 
